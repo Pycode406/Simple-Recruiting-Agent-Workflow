@@ -19,7 +19,6 @@ Traditional keyword-based applicant tracking systems (ATS) often miss context. T
 
 ## Graph Architecture
 
-```mermaid
 graph TD
     START[__start__] --> CatExp[Categorize Experience]
     CatExp --> Assess[Assess Skillset]
